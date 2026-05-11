@@ -68,8 +68,6 @@ public class Main {
         // 3c. Tentative d'affecter un même employé à deux départements
         System.out.println("\n-- Tentative d'affecter e1 à dept2 (déjà dans dept1) --");
         affectation.ajouterEmployeDepartement(e1, dept2);
-        // Observation : la structure HashMap ne permet pas d'avoir deux valeurs pour la même clé.
-        // L'employé e1 reste affecté à dept1 grâce à notre vérification containsKey().
 
         // 6. Afficher les employés
         System.out.println();
