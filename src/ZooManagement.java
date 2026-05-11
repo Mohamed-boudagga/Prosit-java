@@ -11,9 +11,9 @@ public class ZooManagement {
     static Zoo     zoo     = null;
 
     public static void main(String[] args) {
-        System.out.println("╔══════════════════════════════╗");
-        System.out.println("║     ZOO MANAGEMENT SYSTEM    ║");
-        System.out.println("╚══════════════════════════════╝");
+
+        System.out.println("     ZOO MANAGEMENT SYSTEM    ");
+
 
         int choix;
         do {
@@ -38,9 +38,9 @@ public class ZooManagement {
     }
 
     static void afficherMenuPrincipal() {
-        System.out.println("\n==============================");
+        System.out.println("\n****************************");
         System.out.println("        MENU PRINCIPAL        ");
-        System.out.println("==============================");
+        System.out.println("****************************");
         System.out.println(" 1. Creer un Zoo");
         System.out.println(" 2. Ajouter un Animal");
         System.out.println(" 3. Supprimer un Animal");
